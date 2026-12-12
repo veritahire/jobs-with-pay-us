@@ -17,310 +17,310 @@ around 2.9 million live jobs free at [veritahire.com](https://veritahire.com/sea
 Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritahire/us-entry-level-jobs) · [US Internships and Co-ops](https://github.com/veritahire/us-internships) · [Remote Jobs in the US](https://github.com/veritahire/remote-jobs-us) · [US Nursing Jobs (RN, LPN/LVN, NP, CNA)](https://github.com/veritahire/nursing-jobs-us)
 
 <!-- jobs:start -->
-**300 jobs**, updated 2026-12-11. Every one was confirmed on the employer's own career site in the last 3 days.
+**300 jobs**, updated 2026-12-12. Every one was confirmed on the employer's own career site in the last 3 days.
 
 | Role | Employer | Location | Pay (as posted) | Type | Posted | |
 |---|---|---|---|---|---|---|
-| Nurse Practitioner | Pathways Hospice | Fort Collins, CO | $119,392 - $140,275 annually | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123333785) |
-| Lawn Care Spray Technician | Senske Family of Companies | Winder, GA | $20–$23/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123333722) |
-| Secretary I - HR, CTA, Recruitment | Caddo Parish Public Schools | Shreveport, LA | $34,178 - $45,172 Per Year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123333720) |
-| Classified Painter | Caddo Parish Public Schools | Shreveport, LA | $34,178 - $45,172 Per Year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123333719) |
-| Lawn Care Technician - TurfPride | Senske Family of Companies | Marietta, GA | $20-$23/HR | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123333718) |
-| Nursing Assistant Registered-Part Time PM/Night Shift | Browns Valley Health Center | Browns Valley, MN | $22.60/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123333615) |
-| Activity Aide On Call | Browns Valley Health Center | Browns Valley, MN | $19.06/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123333614) |
-| Retail Team Member Sales - Saginaw | Goodwill North Central Texas | Saginaw, TX | $14.82 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123333451) |
-| Retail Team Member Sales - Keller - Part Time | Goodwill North Central Texas | Keller, TX | $14.82 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123333449) |
-| Campus Monitor | Harlandale Independent School District | San Antonio, TX | $16.30 - $22.98 Per Hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123333448) |
-| Sr. Superintendent - Healthcare | DPR Construction | Sacramento, CA | $169K–$226K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123333219) |
-| Assistant Superintendent | DPR Construction | Sacramento, CA | $109K–$152K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123333218) |
-| Office Coordinator | DPR Construction | Ashland, VA | $50K–$66K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123333216) |
-| E-Commerce Associate | Easterseals-Goodwill Northern Rocky Mountain | Boise, ID | $17.00/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123332913) |
-| Machinist 1 | Propelis | Waukesha, WI | $23–$24/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123332880) |
-| Medication Technician (Certified AZ Caregiver) | Cogir Senior Living | AZ | $20-$22 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123332662) |
-| Dining Room Manager - Tuesdays thru Saturdays! | Cogir Senior Living | AZ | $23-$25 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123332661) |
-| Dining Server, Part Time: Weekdays & Weekends 3-7PM! | Cogir Senior Living | AZ | $17-$18 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123332660) |
-| Insurance Coverage/Bad Faith Litigation Attorneys | Lewis Brisbois | Rye Brook, NY | $135,000.00/Yr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123332457) |
-| Civil Litigation Attorneys | Lewis Brisbois | NY | $135,000.00/Yr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123332454) |
-| Healthcare & Medical Malpractice Litigation Attorneys | Lewis Brisbois | NY | $135,000.00/Yr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123332451) |
-| Multi-Line Claim Consultant | Ccmsi | TN | $75,000 - $85,000 annually | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123332426) |
-| Customer Service Representative | QC Holdings-LendNation | Columbia, MO | $8 - $27 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123332159) |
-| Software Engineer II | IWCO Job Posting (Updated) | Chanhassen, MN | $85K–$95K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123332053) |
-| National Sales Director | IWCO Job Posting (Updated) | Chanhassen, MN | $150K–$200K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123331988) |
-| Household Goods Sorter and Processor | Goodwill Industries of Northern Illinois | McFarland - Rockford, IL | $16.50 - $20.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123331963) |
-| 21st Century Community Learning Coordinator (CCLC) | Leominster Public Schools | Leominster, MA | $70,000 - $80,000 Per Year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123331956) |
-| Women's Behavioral Healthcare Tech: PRN | Valley Hope | Littleton, CO | $24.00 /hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123331920) |
-| Physician Assistant - Electrophysiology | Stamford Health | Stamford, CT | $131K–$158K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123331696) |
-| Nurse Practitioner - Electrophysiology | Stamford Health | Stamford, CT | $131K–$158K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123331695) |
-| OR/PACU Medical Assistant PRN Weekends | Shady Grove Fertility | Greenwood Village, CO | $21 to $24 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123331542) |
-| Clinical Admin Assistant (Urology) | Shady Grove Fertility | Towson, MD | $24 to $26 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123331517) |
-| Ambulatory Surgery Center Registered Nurse (Per Diem) | Shady Grove Fertility | Solana Beach, CA | $45 to $55 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123331509) |
-| Equipment Operator | Synagro Open Positions | Siler City, NC | $20.00-$25.00 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123331471) |
-| Retention Marketing Specialist 2 | Dexcom | San Diego, CA | $74K–$95K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123331433) |
-| Manager UX Design | Dexcom | San Diego, CA | $161K–$208K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123331420) |
-| Employee Relations Specialist I | Central City Concern | Portland, OR | $73K–$95K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123331065) |
-| Executive Coordinator | Central City Concern | Portland, OR | $69K–$90K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123331057) |
-| Student Advisor | Education Service Center Region 12 (consortium, 48 districts) | Dalhart, TX | $81,132 Per Year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330910) |
-| Introduction to Construction Careers Instructor **$10,000 Bonus** | Education Service Center Region 12 (consortium, 48 districts) | Pampa, TX | $58,356 - $81,888 Per Year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330906) |
-| Telecommunication Instructor **$10,000 Bonus** | Education Service Center Region 12 (consortium, 48 districts) | Plainview, TX | $58,356 - $81,888 Per Year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330904) |
-| Cashier Team Member (Front End Service) - Part Time | Whole Foods Market | Montclair, NJ | $18.75-$25.40 Hourly | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123330739) |
-| Cake Decorator - Full Time | Whole Foods Market | NY | $19.50-$30.20 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330733) |
-| Butcher - Full Time | Whole Foods Market | NY | $19.50-$30.20 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330731) |
-| Shipping & Receiving Clerk | Consolidated Metco | Clackamas, OR | $30/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330674) |
-| Registered Nurse - $5,000 Sign-on Bonus | Sightmd | Pottsville, PA | $35–$40/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330650) |
-| Certified Surgical Technician | Sightmd | Brentwood, NY | $35.00- $40.00/hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330647) |
-| Registered Nurse | Sightmd | Brentwood, NY | $45.00 - $50.00/hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330643) |
-| Specialist, Optical Engineering - Quantum Photonics (Palm Bay, FL or Herndon, VA) | L3Harris | FL | $97K–$180K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330613) |
-| Senior Associate, Optical Engineering - Quantum Photonics (Palm Bay, FL or Herndon, VA) 1 | L3Harris | FL | $86K–$160K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330612) |
-| Scientist, Optical Engineering - Quantum Sensing SME (Palm Bay, FL or Herndon, VA) | L3Harris | FL | $162K–$300K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330611) |
-| Anticipated - COOK/SERVER, Kimpton, Class II, 3 hours per day, 9 months | Ohio K-12 Jobs (SchoolSpring statewide, META Solutions) | MUNROE FALLS, OH | $15.61 Per Hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123330491) |
-| Renhill Educational Aide at Bucyrus Elementary, Multicategory Unit Classroom | Ohio K-12 Jobs (SchoolSpring statewide, META Solutions) | Bucyrus, OH | $16 - $24 | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123330069) |
-| Music and Movement Instructor-Special Needs | Ohio K-12 Jobs (SchoolSpring statewide, META Solutions) | Tiffin, OH | $40,000 | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123330007) |
-| DS Supervisor/Coordinator | Avista Senior Living | Sun City West, AZ | $22.50 - $24.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329867) |
-| Business Office Manager | Avista Senior Living | Yuma, AZ | $18.50 - $20.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329866) |
-| Onboarding Coordinator | Avista Senior Living | Mesa, AZ | $58,000.00 - $63,000.00 Salary/year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329865) |
-| Financial Service Representative (PT) | Goldenwest Credit Union | St. George, UT | $17.00 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123329766) |
-| Consumer Loan Processor | Goldenwest Credit Union | Washington Terrace, UT | $19.50 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329765) |
-| Treasury Management Solutions Analyst | Sunflower Bank | AZ | $60K–$70K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329653) |
-| Treasury Management Officer I | Sunflower Bank | TX | $65K–$80K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329649) |
-| Portfolio Manager III | Sunflower Bank | CO | $105K–$120K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329645) |
-| Key Account Rep - Bus_Fin | City of Loveland | Loveland, CO | $77,658.88 - 104,839.70 annually | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329568) |
-| T26/27 - SCHOOL COUNSELOR (Swanson MS) | Arlington Public Schools | Arlington, VA | $65K–$145K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329468) |
-| M26/27 BUILDING OPERATING ENGINEER (GUNSTON) | Arlington Public Schools | Arlington, VA | $30.73 - $55.37 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329467) |
-| Staff Nurse - Medical Surgical Unit - G6 | Northern Light Health | Bangor, ME | $38.92–$59.40/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329465) |
-| Trauma Nurse Coordinator/RN - Trauma Program | Northern Light Health | Bangor, ME | $35.92–$55.13/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329464) |
-| Registered Nurse I- Psych - Psychiatric Unit - Pediatric | Northern Light Health | Bangor, ME | $29.68–$45.55/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329460) |
-| Lincolnwood-Seasonal Store Associate Part Time | Binny's Beverage Depot | Lincolnwood, IL | $17.50/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123329385) |
-| Temporary Intern Technology Solutions Analyst | Cotiviti | Remote (UT) | $21.00 to $30.00 per hour | Internship | 2026-12-11 | [View](https://veritahire.com/j/123329381) |
-| Document Control & Configuration Administrator | Laird Performance Materials | Carlsbad, CA | $56K–$88K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329326) |
-| Buyer Planner I | Laird Performance Materials | Carlsbad, CA | $49K–$77K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329325) |
-| Production Operator | PPG Industries | Mojave, CA | $24.75 hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123329263) |
-| 3rd Party Compliance/Risk Supervisor - To 115K - Santa Monica, CA - Job 3873 | The Symicor Group | Santa Monica, CA | $115K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328906) |
-| Sales Administrator | Waste Connections | Chambersburg, PA | $20.00 to $22.00 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328814) |
-| CDL Driver | Waste Connections | Rayne, LA | $22/hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328594) |
-| Landfill Gas Tech | Waste Connections | Rockford, IL | $25 an hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328587) |
-| Janitor | AMC Theatres | Murfreesboro, TN | $11.50–$12/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123328205) |
-| Facility Maintenance Manager | AMC Theatres | Denver, CO | $24–$25.20/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328204) |
-| Dishwasher | AMC Theatres | Philadelphia, PA | $12–$12.50/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123328203) |
-| SCADA Systems Analyst | Chesapeake Utilities Corporation | DE | $33.17 - $55.29 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328115) |
-| EMR Academy | Priority Ambulance | Roswell, GA | $13 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328106) |
-| Site Manager | Daifuku | DC | $103K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328099) |
-| Sales Coordinator, Financial Services Team | NielsenIQ | Remote (NY) | $41K–$65K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328086) |
-| Insights Analyst | NielsenIQ | OH | $58K–$65K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328085) |
-| Business Development Manager, Retail Solutions | NielsenIQ | Remote (Chicago, IL) | $78K–$110K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328084) |
-| RN Case Manager - Homecare - Salt Lake City (56661) | Rocky Mountain Care | UT | $37.00 - $39.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328083) |
-| Registered Nurse/LPN Diabetic Visit Nurse (56664) | Rocky Mountain Care | UT | $34.00 - $36.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328082) |
-| Registered Nurse Case Manager Home Health (56665) | Rocky Mountain Care | UT | $36.00 - $40.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328081) |
-| Assistant Station Manager - Operations | Skyhop Global LLC | GA | $60,000-$65,000 per year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123328010) |
-| Dishwasher / Steward | Waterford Hotel Group, Inc. | Williamstown, MA | Up to $19.00 | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327733) |
-| Maintenance Technician | Waterford Hotel Group, Inc. | New Orleans, LA | $20.00 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327732) |
-| Banquet Server | Waterford Hotel Group, Inc. | Cromwell, CT | Up to $9.50 plus tips | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123327730) |
-| Senior Administrative Coordinator | Samaritan Daytop Village, Inc. | Queens, NY | $73K–$90K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327717) |
-| Team Leader, ACT Program | Samaritan Daytop Village, Inc. | Brooklyn, NY | $80K–$97K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327716) |
-| Virtual Nurse/Nursing Care Partner (PRN) | VHC Health (Virginia Hospital Center) | Arlington, VA | USD $21.00/Hr. | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123327700) |
-| Virtual Nurse/Nursing Care Partner | VHC Health (Virginia Hospital Center) | Arlington, VA | USD $21.00/Hr. | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327699) |
-| Registered Nurse, Urology | VHC Health (Virginia Hospital Center) | Arlington, VA | USD $44.20/Hr. | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327697) |
-| Para, Special Education PIV-ISP, 6.75 hrs/day, 183 days | Lincoln Public Schools (NE) | Lincoln, NE | $22.34 Per Hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327686) |
-| Para, Family Literacy Childcare (Hourly), 2.5 hrs/day | Lincoln Public Schools (NE) | Lincoln, NE | $18.70 Per Hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123327685) |
-| Para, Special Education PIV-ISP, 7 hrs/day, 183 days | Lincoln Public Schools (NE) | Lincoln, NE | $22.34 Per Hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327684) |
-| Senior Principal Software Engineer IT - Incentive Compensation | Dell | US | $147K–$202K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327662) |
-| Technical Staff, Software Engineer IT- Incentive Compensation | Dell | US | $178K–$245K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327661) |
-| Senior Principal Software Engineer - Agentic AI Development-IT | Dell | Round Rock, TX | $147K–$202K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327660) |
-| HS Science - NWHS (26/27 school year) | Waukee Community School District | Waukee, IA | $57,200 Per Year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327601) |
-| General Clerk (REPOST) (Part-time, up to 20 hrs./wk, $16.06 per/hr.) - Oconee/Pickens Area Office | State of South Carolina | Columbia, SC | $16.06 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123327568) |
-| Associate Vice President for Fiscal Services/Controller | State of South Carolina | Columbia, SC | $144K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327545) |
-| Associate Editor, Delacorte Press - Licensed Publishing (Open to Remote) | Penguin Random House (Bertelsmann careers) | NY | $70K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327482) |
-| Editorial Assistant, Penguin Press (Hybrid) | Penguin Random House (Bertelsmann careers) | NY | $55K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123327481) |
-| Retail Assistant Store Manager | Skechers | Merrimack, NH | $20.60–$21.85/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123327400) |
-| Retail Key Holder | Skechers | Jackson, TN | $15.85–$16.82/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123327391) |
-| Retail Sales Associate | Skechers | Howell, NJ | $17/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123327359) |
-| Retail Store Manager (Bench) | Michaels | Ventura, CA | $70K–$93K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123325167) |
-| Party & Event Host | Michaels | Brighton, CO | $15.16–$17.70/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123325165) |
-| Part Time Framer | Michaels | Bellingham, WA | $19.25–$22.60/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123325161) |
-| STORE MANAGER CANDIDATE | Dollar General | Lacy Lakeview, TX | $59,100 - $62,060 a year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123323569) |
-| STORE MANAGER | Dollar General | Fair Haven, VT | $53K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123323546) |
-| Software Engineer, Runtime & C++ Middleware | Plus | Santa Clara, CA | $120,000 - $200,000 a year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123322408) |
-| Senior Machine Learning Infrastructure Engineer | Plus | Santa Clara, CA | $160,000 - $200,000 a year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123322390) |
-| Principal Engineer / Director, Motion Planning | Plus | Santa Clara, CA | $200K–$280K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123322382) |
-| Intern, Project Development | Engie | OH | $21–$32/hr | Internship | 2026-12-11 | [View](https://veritahire.com/j/123322357) |
-| Wind Technician II | Engie | OK | $28.21–$43.24/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123322335) |
-| N99547 Little Rowdy CC Lead Teacher | Northeastern State University | Broken Arrow, OK | $39K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123322312) |
-| Diesel Technician III | Penske Truck Leasing (incl. Penske Logistics) | Jamaica, NY | $35.72/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123321556) |
-| Diesel Technician/Mechanic III - Entry Level | Penske Truck Leasing (incl. Penske Logistics) | Phoenix, AZ | $25.50/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123321555) |
-| Truck Driver - CDL Class A - Penske Logistics | Penske Truck Leasing (incl. Penske Logistics) | Kings Mountain, NC | $68000 annually | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123321554) |
-| Inside Sales Representative | Hood Distribution | High Point, NC | $38K–$43K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123321516) |
-| Marketing Coordinator | Asphalt Green | NY | $55,000.00 - $65,000.00 Salary/year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123321515) |
-| Cycling Instructor | Asphalt Green | Upper East Side - New York, NY | $53.00 - $53.00 Hourly | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123321514) |
-| Development Communications Manager | Asphalt Green | Upper East Side - New York, NY | $80,000.00 - $100,000.00 | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123321513) |
-| Director, Sustainability Reporting and Communication | Oracle | Nashville, TN | $146,300 to $306,400 per annum | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123320758) |
-| Sr Principal Sustaining Operations Program Manager, Server & Rack Manufacturing | Oracle | Santa Clara, CA | $126,200 to $264,100 per annum | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123320051) |
-| Commissioning APM | Oracle | Saline, MI | $91K–$187K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123319971) |
-| Licensed State Vehicle Inspector - Ira Toyota Hyannis | Group 1 Automotive | Hyannis, MA | $20.00 - $25.00/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123318532) |
-| Automotive Service Advisor - IRA Toyota Hyannis | Group 1 Automotive | Hyannis, MA | $60K–$125K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123318475) |
-| Automotive Technician/Mechanic - Ira Toyota of Hyannis | Group 1 Automotive | Hyannis, MA | $25.20 - $65.00/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123318432) |
-| Life Skills Coach (Direct Service Professional) | Reach - Resource For Education, Advocacy, Communication, and Housing | Downey, CA | $17.65 - $19.85 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123318300) |
-| Program Coordinator Maritime Trades (Lead) | Community College of Rhode Island | Westerly, RI | $86660 per year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123317243) |
-| Microbiology Lab Technician | System One | Crystal, MN | $28 - $32.50/hr | Contract | 2026-12-11 | [View](https://veritahire.com/j/123316738) |
-| Electrical Technician (2nd Shift) | System One | Bath, PA | $84K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123316725) |
-| OSP Inspector | System One | Brier, WA | $32/hour | Contract | 2026-12-11 | [View](https://veritahire.com/j/123316648) |
-| Senior Underwriter, Management Liability | Commercial Surety Underwriter | NJ | $63K–$138K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123315431) |
-| Sr Inspector-Richmond, VA | Long & Foster Companies, Inc. | Fairfax, VA | $24,960.00 annually | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123315201) |
-| Resource Aide (HPE - 4 hrs) | Lee's Summit R-7 School District | LEES SUMMIT, MO | $15 - $20.57 Per Hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123314943) |
-| Sr. Key Account Sales Specialist | Bosch Group | Remote (Lincolnshire, IL) | $145–$170K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123314797) |
-| Human Resources Intern (Winter 2027) | Bosch Group | Londonderry, NH | $25.00-28.00/hour | Internship | 2026-12-11 | [View](https://veritahire.com/j/123314785) |
-| Area Sales Manager - Colorado | Bosch Group | Remote (Denver, CO) | $75K–$90K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123314743) |
-| CDS Full Time Event Manager - Product Demonstration | Advantage Solutions | Littleton, CO | $58K–$68K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123314206) |
-| Junior Cost Specialist / Denver, CO or Lone Tree, CO | Infrasource, A Quanta Services Company | Denver, CO | $28.84/Hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123313921) |
-| Bilingual Spanish - Retail Sales Manager | My Wireless | CA | $48,276.00 - $73,276.00 Base+Commission/year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123313828) |
-| Assistant Sales Manager | My Wireless | CA | $38,000.00 - $63,000.00 Base+Commission/year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123313823) |
-| Bilingual Spanish - Assistant Sales Manager | My Wireless | CA | $38,001.60 - $63,000.00 Base+Commission/year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123313815) |
-| Triage Clinician | Pine Street Inn | MA | $70,990.00 - $114,400.00 annually | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123313777) |
-| Regulatory Affairs Associate - Cosmetics | SGS | Fairfield, NJ | $62K–$75K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123313764) |
-| Microbiologist II | SGS | Lincolnshire, IL | $26.00 - $28.00/Hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123313742) |
-| Director, Diversified Technical Services - Cosmetics & Hygiene | SGS | Fairfield, NJ | $120K–$180K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123313735) |
-| Physical Therapy Tech | Mountain Land Physical Therapy | ID | $12/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123313649) |
-| Territory Manager | Acosta Group | Murrieta, CA | $72384.00 - $72384.00 a year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123311676) |
-| Product Demonstrator PT | Acosta Group | San Francisco, CA | $19.18 - $19.18 an hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123311669) |
-| Senior Manager, Client Solutions | Acosta Group | Lewisville, TX | $72,600.00 - $90800.00 a year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123311621) |
-| ServiceNow- ServiceNow Moveworks AI Architect Manager - Tech Cons - Open Location | EY | IL | $143K–$262K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123310840) |
-| Service Delivery Center, Data Engineer - Senior Manager | EY | NC | $102K–$270K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123310835) |
-| Client Technology - Software Engineering - Principal Software Engineer | EY | NJ | $147K–$249K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123310826) |
-| Regional Sales Associate | Nilfisk-advance US | Chicago, IL | $68K–$85K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123310619) |
-| Regional Sales Manager | Nilfisk-advance US | Greenville, SC | $80K–$100K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123310615) |
-| Sales Associate | Nilfisk-advance US | Baltimore, MD | $68K–$85K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123310613) |
-| Director Infrastructure and Cloud | Sun Life | Kansas City, MO | $160K–$240K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123308607) |
-| Business Operations Software Engineer 2027 Co-op | Sun Life | Kansas City, MO | $22 an hour | Contract | 2026-12-11 | [View](https://veritahire.com/j/123308596) |
-| Identity and Access Management Analyst | Sun Life | OR | $66K–$100K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123308578) |
-| Sr. Principal IP legal Counsel | Medtronic Diabetes | Minneapolis, MN | $164K–$278K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123308427) |
-| Senior Software Quality Engineer | Medtronic Diabetes | San Diego, CA | $87K–$149K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123308419) |
-| Principal Software Quality Engineer | Medtronic Diabetes | San Diego, CA | $109K–$185K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123308409) |
-| Territory Business Manager, Dermatology - Upper Manhattan | Organon | NY | $85K–$144K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123308148) |
-| Director, Market Access | Organon | NJ | $168K–$286K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123308143) |
-| Director, Business Development | Organon | NJ | $168K–$286K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123308129) |
-| Staff Software Engineer | Illumina | CA | $156K–$233K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123306160) |
-| Sr Staff Sourcing Manager - Facilities & Construction | Illumina | CA | $142K–$212K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123306159) |
-| Senior Clinical Informatics Sales Specialist, Pacific | Illumina | CA | $98K–$148K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123306152) |
-| Plant Manager | Lignetics | White Pigeon, MI | $120,000 - $130,000/year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123306000) |
-| MAINTENANCE TECHNICIAN | Shamin Hotels | Richmond, VA | $17.50 - $19.50 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123305999) |
-| Barmaster | Shamin Hotels | Chester, VA | $14.00 - $16.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123305998) |
-| Specimen Processor- Full Time- 3rd Shift | Labcorp | Englewood, CO | $18.88–$22.22/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123305887) |
-| Sample Handling Assistant I | Labcorp | Madison, WI | $19/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123305883) |
-| Sample Handling Asst I | Labcorp | Madison, WI | $19/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123305882) |
-| Senior Financial Analyst | Eaton | TX | $86000 -$100,000 annually | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123305761) |
-| Senior Sales Engineer - Energy Transition | Eaton | GA | $108K–$158K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123305759) |
-| Machine Shop Team Leader | Eaton | WI | $31/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123305758) |
-| Patient Care Coordinator | Dallas Ivf | Ivy Fertility Chicago - Chicago, IL | $25.00 - $28.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123305584) |
-| Front Desk Ambassador | Associa | Highlands Ranch, CO | $19-$21 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123305573) |
-| Concierge (Part time) | Associa | Providence, RI | $20–$25/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123305571) |
-| Concierge | Associa | Providence, RI | $20–$25/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123305570) |
-| CT Tech - Hospital / 13-Week Local Contract - Vineland, NJ | Ghr Healthcare | Vineland, NJ | $2202 - $2447 per week | Contract | 2026-12-11 | [View](https://veritahire.com/j/123305182) |
-| Cath Lab / Registered Nurse - PA / 13-Week Local RN Contract - Meadowbrook, PA | Ghr Healthcare | Meadowbrook, PA | $2841 - $3157 per week | Contract | 2026-12-11 | [View](https://veritahire.com/j/123305181) |
-| Occupational Therapist (OT) - Geriatrics (LTC) / Permanent Position - Vero Beach, FL | Ghr Healthcare | Vero Beach, FL | $76385 - $96267 | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123305180) |
-| Adult School - ESL Teacher (Evening Shift - T/Th / 6:15 pm - 9:00pm) | Sequoia Union High School District | Redwood City, CA | $50.07 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123305173) |
-| Community Habilitation Specialist - Mentor, Orange County | Greystone Programs, Inc. | NY | $19.00 - $19.00 Hourly | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123304958) |
-| Community Habilitation Specialist - Mentor, Dutchess County | Greystone Programs, Inc. | Hopewell Junction, NY | $19.00 - $19.00 Hourly | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123304957) |
-| Laborer | Saiia Construction Company Llc | Wortham, TX | $18.00-$20.50/hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123304470) |
-| Foreman-Electrical | Saiia Construction Company Llc | Sherrill, AR | $32.00-$34.00/ hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123304462) |
-| Field Foreman | Saiia Construction Company Llc | Charlotte, NC | $21-$35 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123304459) |
-| Medical Equipment Delivery Driver - $5,000 Sign-on Bonus | Northwest Respiratory Services | NE | $20.00 - $23.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123304426) |
-| Housekeeping Supervisor | Buffalo Lodging | Marlborough, MA | $20.50/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123304208) |
-| IdAM Engineer (SailPoint Developer) - DoW | INNOVIM | Colorado Springs, CO | $100,000 - $150,000 annually | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123304190) |
-| Associate Professor - SOM Radiation Oncology Clinical | Center For International Health, Education, and Biosecurity (ciheb) At Umb | US | $238K–$561K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123304107) |
-| Housekeeper | WesleyLife | West Des Moines, IA | $16.00 - $18.00 / hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123303770) |
-| CNC Operator- Panels (2nd Shift) | Plascore, Inc. | MI | $23.29/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123303534) |
-| Laminator- Panels 581 (2nd Shift) | Plascore, Inc. | MI | $22.58 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123303512) |
-| First Shift Operations Supervisor | Hub Group | Romeoville, IL | $59,300 - $69,150/year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123303204) |
-| Controls Engineer | Wunderlich-malec Engineering, Inc. | Boise, ID | $85K–$115K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123302923) |
-| Math Teacher - Secondary (Assignment TBD) | Council Bluffs Community School District | Council Bluffs, IA | $50K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123300168) |
-| College and Career Exploratory Teacher | Council Bluffs Community School District | Council Bluffs, IA | $50K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123300163) |
-| Special Education Teacher - Secondary (Assignment TBD) | Council Bluffs Community School District | Council Bluffs, IA | $50K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123300158) |
-| Superintendent of Schools INTERNAL APPLICANTS ONLY | Pueblo County School District 70 | Pueblo, CO | $192K–$223K | Internship | 2026-12-11 | [View](https://veritahire.com/j/123299394) |
-| Administrative Professional, 12-Month, Payroll Technician | Wayzata Public Schools | Plymouth, MN | $25.70–$27.92/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123299271) |
-| Maintenance Supervisor | Quanex Building Products Corporation | Cambridge, OH | $83K–$99K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123299013) |
-| Data Analyst | Dexter Magnetic Technologies | IL | $90K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298867) |
-| Automation Engineer - Experienced | Janicki Industries | Layton, UT | $35.91 - $45.76 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298718) |
-| Weld Engineer | Janicki Industries | Mount Vernon, WA | $85K–$135K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298716) |
-| Millwright | Janicki Industries | Hamilton, WA | $25 - $50 an hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298715) |
-| Sales Director, K-12 | Bluum Branding | Los Angeles, CA | $170K–$190K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298587) |
-| Out of School Time Supervisor (Full-Time) | Eastern Carver County Schools | Chaska, MN | $64,739 per year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298584) |
-| Transfer Driver/In-State | Moon Valley Nurseries | Phoenix, AZ | $20.00 - $25.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298583) |
-| Labor- Yard Water | Moon Valley Nurseries | Buda, TX | $15.50 - $25.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298582) |
-| Groundsman - Planting Crew | Moon Valley Nurseries | Phoenix, AZ | $15.50 - $25.00 Hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298581) |
-| Branch Manager | Northeastern Supply | Hagerstown, MD | $54,080.00 - $100,000.00 Salary/year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298553) |
-| Maintenance Technician 3 | Altice USA | NY | $63,581.00 - $104,455.00 / year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298545) |
-| CSEA Transfer Opportunity - Office Assistant 1 - Mission San Jose Elementary (Internal Only PC:1397) | Fremont Unified School District | Fremont, CA | $27.33 - $32.40 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123298544) |
-| School Psychologist - Long-Term Substitute - Part-Time (.6 FTE) | Mounds View Public Schools | Shoreview, MN | $62K–$76K | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123298543) |
-| Part-time (60%) French Teacher | Moorpark Unified School District | Moorpark, CA | $57839 - $88559 per year | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123298532) |
-| Systems Administrator II | CorVel | Portland, OR | $70K–$117K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298309) |
-| CA Senior Liability Claims Specialist | CorVel | Rancho Cucamonga, CA | $29.35 - $47.28 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298308) |
-| Senior Liability Claims Specialist | CorVel | Charlotte, NC | $61K–$98K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298306) |
-| Assistant Principal'); document.write(' | Cleveland Independent School District (TX) | Cleveland, TX | $73K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298286) |
-| Associate Equity Trader & Analyst | First Hawaiian Bank | Honolulu, HI | $56,000-$80,000/year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298205) |
-| Strategic Account Executive - Critical & Pediatric Care | Agiliti | Not Applicable, MN | $197K–$274K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298119) |
-| Strategic Account Executive - Capillaire | Agiliti | Not Applicable, MN | $197K–$274K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298115) |
-| One to One Paraprofessional | New Brunswick Public Schools | New Brunswick, NJ | $29K–$47K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298114) |
-| Special Education Teacher Grade 6 | New Brunswick Public Schools | New Brunswick, NJ | $63K–$104K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123298112) |
-| Trail Crew | Sierra-at-tahoe Resort | Legal Address - TWIN BRIDGES, CA | $20.00 - $20.00 Hourly | Contract | 2026-12-11 | [View](https://veritahire.com/j/123297857) |
-| Director of Sales | Potter Electric Signal | Atlanta, GA | $160,000.00 - $175,000.00 Salary | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297856) |
-| ESD Recruitment & Development Manager | Potter Electric Signal | Maryland Heights, MO | $80,000.00 - $190,000.00 Base+Commission/year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297855) |
-| Strategic Account Manager | Potter Electric Signal | Maryland Heights, MO | $95,000.00 - $190,000.00 Base+Commission/year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297854) |
-| Head Custodian- Maplebrook | Naperville Community Unit School District 203 | Naperville, IL | $18.95/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297585) |
-| Mechanical Designer | Analogic Jobs US | Vista, CA | $40 - $50 hourly | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297580) |
-| Electrical Engineer | Analogic Jobs US | Vista, CA | $115,000-$140,000 annually | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297577) |
-| Systems Test Engineer | Analogic Jobs US | Vista, CA | $90,000-$115,000 annually | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297576) |
-| Warehouse Receiver /1st Shift / Monday-Friday | Unlimited Potential | St. Rose, LA | $ 17/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297341) |
-| Warehouse Supervisor | Unlimited Potential | Reno, NV | $62,000 - $67,000 per year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297335) |
-| Warehouse Order Selector / 2nd Shift/ Monday-Friday | Unlimited Potential | Indianapolis, IN | $22/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297334) |
-| Product Development Chemist/Engineer | Illinois Tool Works | Cincinnati, OH | $85K–$110K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297313) |
-| Automation Machine Operator - 12HR Night Shift (Rotating) | Illinois Tool Works | WA | $20.10/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297311) |
-| Utility Operator - 12HR Night Shift (Rotating) | Illinois Tool Works | WA | $18.40/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123297305) |
-| ADMISSIONS MANAGER - FINANCE - FULL-TIME DAYS (25482) | Bergen New Bridge Medical Center | Paramus, NJ | $80,000 to $120,000 annually | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123296547) |
-| NURSE MANAGER / LONG TERM CARE / FULL-TIME DAY SHIFT (20611) | Bergen New Bridge Medical Center | Paramus, NJ | $120,000-$143,000/Year | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123296544) |
-| Student Support Clerk | Independent School District 196 | Rosemount, MN | $21.53 - $24.16 Hourly | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123296543) |
-| Evening Custodian (Temporary Assignment) | Independent School District 196 | Rosemount, MN | $22.86 - 26.57 Hourly | Contract | 2026-12-11 | [View](https://veritahire.com/j/123296538) |
-| Assistant Administrator - High School (.49 FTE) | Independent School District 196 | Rosemount, MN | $124K | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123296537) |
-| Personnel Clerk - Provisional | Nassau Boces | Garden City, NY | $46K–$56K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123296535) |
-| Financial Analyst | Ashcroft Brand | Stratford, CT | $74K–$92K | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123296523) |
-| Assistant, Community Preschool (20 Hrs) | Avon Community School Corporation | Avon, IN | $18.75/hr | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123296481) |
-| Food Service Cook (35 Hrs) | Avon Community School Corporation | Avon, IN | $19.50/hr | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123296475) |
-| Instructional Aide, Special Education at John F. Kennedy CLMH-9.2 | Sacramento City Unified School District | Sacramento, CA | $20.08 - $30.36 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123296028) |
-| IEP Designated Instructional Para-Special Ed CLMT-13.8 | Sacramento City Unified School District | Sacramento, CA | $20.08 - $30.36 per hour | Part-time | 2026-12-11 | [View](https://veritahire.com/j/123296027) |
-| Youth Services Program Associate at Youth Development CLMT-23.1 | Sacramento City Unified School District | Sacramento, CA | $31.03 - $37.01 per hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123296026) |
-| Housekeeper | Hospitality Management Corporation | Hearne, TX | $13 – $14 an hour | Full-time | 2026-12-11 | [View](https://veritahire.com/j/123296012) |
-| Claim Clerk | Ccmsi | Salem, OR | $20- $24 / hour | - | 2026-12-11 | [View](https://veritahire.com/j/123332428) |
-| Surgical Tech, HSS, Tully Health Center | Stamford Health | Stamford, CT | $31.85 - $46.59 an hour | - | 2026-12-11 | [View](https://veritahire.com/j/123331698) |
-| EMT Academy | Priority Ambulance | Chattanooga, TN | $13.25/hr | - | 2026-12-11 | [View](https://veritahire.com/j/123328109) |
-| Automation Tech II | Daifuku | Ellabell, GA | $27–$38/hr | - | 2026-12-11 | [View](https://veritahire.com/j/123328098) |
-| Administrative Assistant | Daymark Recovery Services | Mecklenburg BHUC - Charlotte, NC | $16–$17.50/hr | - | 2026-12-11 | [View](https://veritahire.com/j/123327723) |
-| Operations Coordinator II (Senior Shift Supervisor) | Samaritan Daytop Village, Inc. | Brooklyn, NY | $32.06/hr | - | 2026-12-11 | [View](https://veritahire.com/j/123327720) |
-| Unit Clerk EH | Legacy Health | PORTLAND, OR | $26.86 /Hr | - | 2026-12-11 | [View](https://veritahire.com/j/123327711) |
-| Clinic Supervisor | Legacy Health | BEAVERTON, OR | $47.12 /Hr | - | 2026-12-11 | [View](https://veritahire.com/j/123327710) |
-| Clinic Services Specialist 2 - Medical Receptionist | Legacy Health | GRESHAM, OR | $30.39 /Hr | - | 2026-12-11 | [View](https://veritahire.com/j/123327709) |
-| Material Handler II | Penguin Random House (Bertelsmann careers) | NV | $21.00 per hour | - | 2026-12-11 | [View](https://veritahire.com/j/123327483) |
-| Technician | Aftermath Services / Trauma Cleaning and Biohazard Removal Specialists | Northampton, PA | $23- $25 per hour | - | 2026-12-11 | [View](https://veritahire.com/j/123315132) |
-| INSTRUCTIONAL AIDE - PARAPROFESSIONAL | Hamilton County Esc | Cincinnati, OH | $18.99 per hour | - | 2026-12-11 | [View](https://veritahire.com/j/123313685) |
-| Special Education Aide | Dearborn Public Schools | Dearborn, MI | $16.67/hr | - | 2026-12-11 | [View](https://veritahire.com/j/123313058) |
-| Campus Support Staff - Full-Time, Part-Time Assignments or substitutes | Dearborn Public Schools | Dearborn, MI | $18.45/hr | - | 2026-12-11 | [View](https://veritahire.com/j/123311828) |
-| 03 - Service Technician | Northwest Respiratory Services | MN | $23.00 - $25.00 Hourly | - | 2026-12-11 | [View](https://veritahire.com/j/123304425) |
-| Utility Operator | Energy Transfer | WESTVILLE, NJ | $35.57/hr | - | 2026-12-11 | [View](https://veritahire.com/j/123304345) |
-| RN Clinical Supervisor | Aveanna Healthcare | Sioux Falls, SD | $80K–$83K | - | 2026-12-11 | [View](https://veritahire.com/j/123304344) |
-| RN Clinical Manager | Aveanna Healthcare | Needham, MA | $95K–$100K | - | 2026-12-11 | [View](https://veritahire.com/j/123304343) |
-| RN Case Manager - Clinical Supervisor | Aveanna Healthcare | Tacoma, WA | $92K–$95K | - | 2026-12-11 | [View](https://veritahire.com/j/123304342) |
-| Assistant Coach- Track and Field: Multiple Openings- JUMPS at Eastlake High School | Lake Washington School District | Redmond, WA | $19.98 per hour | - | 2026-12-11 | [View](https://veritahire.com/j/123299515) |
-| Online Learning Student Mentor - High School | School District 27j | Brighton, CO | $23.20 - $28.63 per hour | - | 2026-12-11 | [View](https://veritahire.com/j/123299331) |
-| Special Education Paraprofessional - Intensive Needs - High School | School District 27j | Brighton, CO | $21.66 per hour | - | 2026-12-11 | [View](https://veritahire.com/j/123299319) |
-| Special Education Paraprofessional - Generalist - High School | School District 27j | Brighton, CO | $20.89 per hour | - | 2026-12-11 | [View](https://veritahire.com/j/123299317) |
-| Long-Term Substitute Teacher - Graphic Design | Medford Public Schools | Medford, OR | $185/hr | - | 2026-12-11 | [View](https://veritahire.com/j/123299010) |
-| Special Education Paraeducator - STAGES | Mounds View Public Schools | Shoreview, MN | $28.05/hour | - | 2026-12-11 | [View](https://veritahire.com/j/123298538) |
-| Urban Forestry Inspector 1 | Metropolitan Government of Nashville and Davidson County | Nashville, TN | $64K | - | 2026-12-11 | [View](https://veritahire.com/j/123298202) |
-| Electrical Inspector 1 | Metropolitan Government of Nashville and Davidson County | Nashville, TN | $64K | - | 2026-12-11 | [View](https://veritahire.com/j/123298201) |
-| Real Property Appraisal Specialist I - Revenue - Baldwin County Commission | Baldwin County | Various Locations, AL | $20.84–$33.55/hr | - | 2026-12-11 | [View](https://veritahire.com/j/123297877) |
-| Mapper III - Re-Appraisal - Baldwin County Commission | Baldwin County | Various Locations, AL | $24.66–$39.84/hr | - | 2026-12-11 | [View](https://veritahire.com/j/123297874) |
-| Mapper I - Re-Appraisal - Baldwin County Commission | Baldwin County | Various Locations, AL | $21.84–$35.19/hr | - | 2026-12-11 | [View](https://veritahire.com/j/123297865) |
-| Title I Program Administrator SIU-E Charter School | East St Louis School District 189 | East St. Louis, IL | $50.00 Hourly | - | 2026-12-11 | [View](https://veritahire.com/j/123297658) |
-| Arts Event Coordinator: Beginning Mariachi Ensemble Sectional Coach - Adrian High School | Adrian Public Schools | Adrian, MI | $21.65/Hr | - | 2026-12-11 | [View](https://veritahire.com/j/123297569) |
-| Arts Event Coordinator: Beginning Mariachi Ensemble Director - Adrian High School | Adrian Public Schools | Adrian, MI | $21.65/Hr | - | 2026-12-11 | [View](https://veritahire.com/j/123297568) |
-| Culturally and Linguistically Diverse Education (CLDE) Para Educator | School District 49 | Peyton, CO | $20.45 to $25.56 per hour | - | 2026-12-11 | [View](https://veritahire.com/j/123296629) |
-| Project Coordinator | Suncoast Post-tension, Ltd. | Seattle, WA | $30.00 - $35.00 / hr | - | 2026-12-11 | [View](https://veritahire.com/j/123296534) |
+| Event Sales Rep - Greater Buffalo | Windownation | Buffalo, NY | $50/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125100805) |
+| New York - Associate (Senior-Level) - ARSB | Milbank | NY | $410,000 - $455,000 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100801) |
+| Manager, Retail eCommerce | New York Botanical Garden | Bronx, NY | $70K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100798) |
+| <![CDATA[Executive Administrative Assistant]]> | University of Houston System | Houston, TX | $57K–$65K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100794) |
+| <![CDATA[Professional Development Specialist II]]> | University of Houston System | Downtown, TX | $48K–$53K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100791) |
+| <![CDATA[Systems Administrator I]]> | University of Houston System | Downtown, TX | $59K–$65K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100788) |
+| Full-Time School Psychologist - School-Based - Noblesville | Pediatric Developmental Services | Noblesville, IN | $45 - $60 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100727) |
+| Full-Time School Psychologist - School-Based - Lawrence | Pediatric Developmental Services | Lawrence, IN | $45 - $60 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100724) |
+| Full-Time School Psychologist - School-Based - Lafayette | Pediatric Developmental Services | Lafayette, IN | $45 - $60 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100723) |
+| Child Nutrition General Worker - 0.5 FTE at Roosevelt High School | Sioux Falls School District | Sioux Falls, SD | $17.75 Per Hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125100432) |
+| Child Nutrition General Worker - .75 FTE at Child Nutrition Services | Sioux Falls School District | Sioux Falls, SD | $17.75 Per Hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125100431) |
+| Child Nutrition Truck Driver - 0.8125 FTE at Central Services | Sioux Falls School District | Sioux Falls, SD | $19.92 Per Hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125100430) |
+| Paraprofessional I (PT)- 184 | Salt Lake City School District | Salt Lake City, UT | $18.50 Per Hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125100421) |
+| Delivery Driver - Warehouse | Salt Lake City School District | South Salt Lake, UT | $36,203 - $44,315 Per Year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100420) |
+| Long-Term Substitute Special Education Paraeducator | Nauset Regional School District | Wellfleet, MA | $108 Per Day | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100395) |
+| Generator Research, Technical Leader II | Epri | NC | $135K–$150K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100195) |
+| Corporate Accounts and Development Executive - Energy and Utilities | Epri | Palo Alto, CA | $130K–$160K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100189) |
+| Distribution Grid Modeling and Analytics - Engineer Staff III | Epri | Knoxville, TN | $92K–$101K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100184) |
+| Director of Sales - Federal Markets (Remote - TX, CA, CO, FL) | Belkin International | Remote (CA) | $150K–$180K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100014) |
+| Vice President, Structurer (Credit) | Bain Capital | NY | $190K–$215K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125100001) |
+| Associate - Special Situations | Bain Capital | NY | $150K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125099999) |
+| Space Navigation and Orbit Determination Analyst | The Aerospace Corporation | Colorado Springs, CO | $92K–$160K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125097062) |
+| 2027 Hardware Security Engineer | The Aerospace Corporation | El Segundo, CA | $82K–$122K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125097058) |
+| AI Governance Operations Specialist | Hogan Lovells Cadwalader | KY | $134,230 to $175,870 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125092145) |
+| Disputes, Employment Associate, Mid-Senior Level | Hogan Lovells Cadwalader | CA | $260,000 to $435,000 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125092142) |
+| Director, Military Sales | Woodward | MI | $189K–$230K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125083375) |
+| Warehouse Order Selector - 2nd Shift | C&S Wholesale Grocers | Windsor Locks, CT | $30.00 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125080725) |
+| Freezer Shipping Clerk | C&S Wholesale Grocers | York, PA | $22 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125080556) |
+| Warehouse Order Selector | C&S Wholesale Grocers | Stockton, CA | $25.88 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125080541) |
+| Patient Services Representative | Cornerstone Family Healthcare | NY | $20.00 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125079993) |
+| On Call Nurse | Bristol Hospice | Webster, TX | $90K–$95K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125079955) |
+| Hospice Care Consultant | Bristol Hospice | Germantown, TN | $75K–$85K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125079954) |
+| RN Case Manager | Bristol Hospice | Redding, CA | $49–$52/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125079953) |
+| Sub Investigator, NP/PA - Clinical Research | Headlands Research | Detroit, MI | $60-64/hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125079931) |
+| Field Technician I-Villa Rica, GA | Ampirical | Villa Rica, GA | $18–$28/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125079920) |
+| DSP Home Manager | Viaquest, Inc. | Zanesville, OH | $18.75–$19.75/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125079917) |
+| Developmental Disabilities LPN | Viaquest, Inc. | Steubenville, OH | $27–$29/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125079916) |
+| Test Engineer | Korry Electronics Co. | Everett, WA | $92K–$138K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125079895) |
+| Inside Auto Appraiser | Travelers | Richardson, TX | $65,400.00 - $108,000.00 | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125079891) |
+| Legal Intern | Travelers | Glendale, CA | $36.00 - $37.00 | Internship | 2026-12-12 | [View](https://veritahire.com/j/125079889) |
+| Unit Manager, Inside Auto (Blend) | Travelers | Hartford, CT | $106,600.00 - $175,900.00 | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125079888) |
+| Physical Therapist | FYZICAL Therapy & Balance Centers | Manassas, VA | $60K–$85K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125079886) |
+| Forensic Social Worker, Parole Revocation Defense Unit | The Legal Aid Society | Bronx, NY | $84K–$126K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125077507) |
+| Staff Attorney, Mental Health | The Legal Aid Society | Bronx, NY | $87K–$157K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125077428) |
+| Director of Immigration Federal Litigation | The Legal Aid Society | NY | $169K–$175K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125077276) |
+| Inside Auto Appraiser | Northland Insurance | NC | $65K–$108K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125074676) |
+| Outside Property Associate Claim Representative | Northland Insurance | OR | $54K–$89K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125074665) |
+| AVP Product Management | Northland Insurance | MD | $150K–$248K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125074605) |
+| Adjudication Specialist | Polaris Pharmacy Services | CA | $22.00 - $22.00 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125074159) |
+| CNC MACHINST | Automation Personnel Services, Inc. | Memphis, TN | $20.00 - $28.00 | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125073994) |
+| Production Associate | Automation Personnel Services, Inc. | Cullman, AL | $15.75 - $16.50 | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125073967) |
+| Machine Operator | Automation Personnel Services, Inc. | Cullman, AL | $18.00 | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125073966) |
+| Dental Assistant - Surgical | Dentologie | Chicago, IL | $23-$29/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125067536) |
+| Broista - Kingsport, TN | Dutch Bros | Kingsport, TN | $10.00 per hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125067139) |
+| Broista - Greeneville, TN | Dutch Bros | Greeneville, TN | $10.00 per hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125067112) |
+| Broista - Alabaster, AL | Dutch Bros | Alabaster, AL | $10.00 per hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125066673) |
+| Patient Access Associate Specialist - PRN | Ensemble Health Partners | SC | $16.83–$21.88/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125064870) |
+| Patient Access & Pre-Access Manager | Ensemble Health Partners | UT | $68K–$103K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125064868) |
+| Legal Analyst | Cimgroup | Los Angeles, CA | $31.25 - $40.87 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125064428) |
+| Director, Accounting (Portfolio Company) | Cimgroup | Los Angeles, CA | $175K–$220K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125064426) |
+| AVP, Infrastructure Procurement & Estimating | Cimgroup | Los Angeles, CA | $175K–$185K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125064422) |
+| Software Engineer, C++ | Ninjaone | CA | $85K–$110K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125063923) |
+| Senior Software Engineer, Java / Patching | Ninjaone | CA | $160K–$210K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125063862) |
+| Manager, Software Engineering / Scalability and Systems | Ninjaone | CA | $150K–$220K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125063757) |
+| Occupational Therapist - Skilled Nursing - Home Health - Full Time | Sanford Health | MN | $32.50–$52/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125062298) |
+| Field Service Representative | Schneider Electric | Frederick, MD | $68K–$102K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125061745) |
+| Data Center Systems Product Owner I | Schneider Electric | Andover, MA | $102K–$152K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125061518) |
+| Field Service Representative - Secure Power/Electronic | Schneider Electric | Ashburn, VA | $68K–$102K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125061429) |
+| Executive Assistant | 3M | Maplewood, MN | $75K–$91K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125059523) |
+| Hutchinson Senior Operations Supervisor | 3M | Hutchinson, MN | $124K–$152K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125059518) |
+| Regional Sales Director, Platform | Workday | TX | $174K–$261K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125057391) |
+| Large Enterprise / Customer Base / Account Executive / Manufacturing | Workday | Remote (GA) | $134K–$201K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125057362) |
+| Large Enterprise / Customer Base / Account Executive / TM & PS | Workday | CA | $134K–$201K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125057360) |
+| Product Marketing Manager | Prudential Financial | Fort Washington, PA | $114K–$189K | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125055884) |
+| Inventory Manager | City of Cape Girardeau, Missouri | MO | $54K–$59K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125055431) |
+| Staff Embedded Motor Controls Software Engineer | Rivian | Carson, CA | $171K–$213K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125050363) |
+| Sr. Manager, AMR Engineering | Rivian | Normal, IL | $161K–$201K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125050308) |
+| Sr. ML Engineer, Pre-training | Rivian | Palo Alto, CA | $179K–$223K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125050037) |
+| Line Cook | Texas Roadhouse | Boynton Beach, FL | $18.00 - $22.00 per hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125049313) |
+| Server | Texas Roadhouse | Lexington Park, MD | $15.00 - $25.00 per hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125049309) |
+| Baker | Texas Roadhouse | Old Bridge, NJ | $16.50 - $18.00 per hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125049273) |
+| Elementary Chinese Immersion Teacher | Schaumburg School District 54 | Schaumburg, IL | $49,833 Per Year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125047575) |
+| Customer Growth Specialist | Phenom | Horsham, PA | $60K–$70K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125047508) |
+| Healthcare Recruiter | New York Psychotherapy and Counseling Center (nypcc) | Queens, NY | $70,000 - $80,000 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125047403) |
+| Client Assignment Manager | New York Psychotherapy and Counseling Center (nypcc) | The Bronx, NY | $90,000 - $95,000 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125047402) |
+| Community Manager - Asher Towne Lake | Greystar | Cypress, TX | $60K–$90K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125047384) |
+| Concierge - Anthology | Greystar | WA | $18–$19/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125047383) |
+| Maintenance Technician - The Clark | Greystar | Philadelphia, PA | $21.50–$23.50/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125047382) |
+| Part-Time Doorstep Trash Collection Specialist - Days - Pickup Truck Required | Valet Living | Cocoa, FL | $18/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125047327) |
+| Part-Time Lead Field Service Technician - Daytime - Truck Required | Valet Living | Houston, TX | $19/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125047325) |
+| Team Member | AES Restaurants | Lehigh Acres, FL | $10 - $14 / Hourly | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125047288) |
+| Undergrad Intern - Operations - New Albany, OH (Summer 2027) | Amgen | Mahoning, OH | $28.87 per hour | Internship | 2026-12-12 | [View](https://veritahire.com/j/125046987) |
+| Specialty/Senior Specialty Representative - Dermatology - Annapolis, MD | Amgen | Baltimore, MD | $90K–$122K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125046984) |
+| Specialty Representative/Senior Specialty Representative - Bone Health -Toledo, OH (West)) | Amgen | Toledo, OH | $92K–$108K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125046982) |
+| Ecommerce Operations Manager | Sauder Woodworking Co. | Archbold, OH | $82K–$110K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125046967) |
+| Cake Decorator | K-VA-T Food Stores (Food City) | Rose Hill, VA | $14.50 - $16.20 / Hourly | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125046961) |
+| Ace Sales Associate | K-VA-T Food Stores (Food City) | Knoxville, TN | $13.25 - $14.45 / Hourly | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125046956) |
+| Cashier | K-VA-T Food Stores (Food City) | Grundy, VA | $13.85 - $14.45 / Hourly | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125046938) |
+| Assistant Store Manager | AutoZone | Vadnais Heights, MN | $19.10–$20/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125044081) |
+| Store Manager | AutoZone | Talladega, AL | $48K–$72K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125044077) |
+| Commercial Sales Manager | AutoZone | Talladega, AL | $15–$22.66/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125044071) |
+| Wealth Analytics Senior Associate | KeyBank | Buffalo, NY | $80K–$150K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125044005) |
+| Financial Crimes Emerging Threat & Surveillance Oversight Compliance Manager | KeyBank | Amherst, NY | $80,000.00 - $150,000.00 annually | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125043955) |
+| Strategic Account Executive - Physician Office | Medline | Portland, OR | $116K–$174K | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125042673) |
+| Front Office Experience Coordinator | Ariat International | San Leandro, CA | $26.00 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125037811) |
+| Senior Engineer - Transmission and Distribution | Huntsville Utilities | Huntsville, AL | $111K–$134K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125037752) |
+| Supervisor - High Fidelity Wraparound | Child and Family Focus Inc. | Willow Grove, PA | $53K–$55K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125037272) |
+| Talent Acquisition Partner | Qurate Retail Group | CA | $75K–$90K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125027507) |
+| Associate Channel Account Manager | Logitech | SC | $91K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125027326) |
+| Pharmacy Intern | Walgreens | Overland Park, KS | $19.50 per hour | Internship | 2026-12-12 | [View](https://veritahire.com/j/125025982) |
+| Associate Director - Government Sales | Verizon | Walnut Creek, CA | $136K–$236K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125021303) |
+| Coord-Tech Customer Svc | Verizon | Macon, GA | $39K–$64K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125021287) |
+| AI Engineer - Go To Market | Verizon | Rolling Meadows, IL | $120K–$231K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125021239) |
+| Preschool/Special Education Paraeducator HW | Pleasant Valley Community School District | Bettendorf, IA | $16.34 - $18.15 Per Hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125015081) |
+| Math Teacher (HS) - 0.5 Year Contract | Pleasant Valley Community School District | Bettendorf, IA | $50,736 - $94,538 Per Year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125015076) |
+| Custodian (Full-Time) 2nd Shift HS | Pleasant Valley Community School District | Bettendorf, IA | $20.48 - $22.76 Per Hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125015050) |
+| Intern/Co-op - Field Engineer - Spring 2027 Opportunities | Baker Hughes | NM | $22–$44/hr | Internship | 2026-12-12 | [View](https://veritahire.com/j/125014905) |
+| Lead Product Compliance Engineer | Baker Hughes | OK | $84K–$155K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125014873) |
+| Digital Technology Senior Advisor - Product Security Engineer | Baker Hughes | OK | $105K–$195K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125014868) |
+| Director, US IT Asset Management | CIBC | NY | $165K–$240K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125007776) |
+| Energy Engineering Manager | Southland Industries | Dulles, VA | $148K–$203K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125006562) |
+| Housekeeper | Montgomery Subacute & Respiratory Center | Plymouth Meeting, PA | $13–$16/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125005773) |
+| CDL A Driver Trainee / FREE CDL Training / Get Paid to Learn! | N & M Transfer Co., Inc. | Neenah, WI | $21.50-$23.00/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125005751) |
+| CDL A Truck Driver / $5,000 Sign-On Bonus / Home Daily | N & M Transfer Co., Inc. | Escanaba, MI | $62K–$75K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125005749) |
+| Local CDL A Truck Driver / Home Daily / $5,000 Sign-On Bonus | N & M Transfer Co., Inc. | Neenah, WI | $81,000/YEAR | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125005744) |
+| Eyecare Sales Associate | EssilorLuxottica (LensCrafters) | CA | $18.36–$25.69/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/125004599) |
+| Licensed Assistant Manager | EssilorLuxottica (LensCrafters) | CA | $26.89–$41.94/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/125004598) |
+| Dance Specialist Bronx | New York Edge | Bronx, NY | $20-25/hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124997240) |
+| FT After School Program Director Brooklyn | New York Edge | Brooklyn, NY | $58K–$62K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124997235) |
+| Work From Home Customer Service Representative - Kansas | Berlin-wheeler, Inc. | Topeka, KS | $11 - $12 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124996400) |
+| Collection Agent / 4-Day Workweek Pilot / Paid for 40 Hours | Berlin-wheeler, Inc. | Topeka, KS | $14 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124996396) |
+| Sr. Strategic Sourcing Manager - NA Chemicals | Avantor | Wayne, PA | $134K–$216K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124991277) |
+| ToddlerTeacher | Phoenix Children's Academy Inc. | Temple, TX | $14.36 - $18.66 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124990664) |
+| Preschool Lead Teacher | Phoenix Children's Academy Inc. | Peoria, IL | $18.15 - $23.0 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124990662) |
+| Lead Two Year Old Teacher | Phoenix Children's Academy Inc. | Kennesaw, GA | $16.0 - $20.8 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124990655) |
+| General Production Part-Time 2nd Shift | Salm Partners, LLC | WI | $24.60/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124990031) |
+| Automation Engineer | Midcontinent Independent System Operator (miso) | Carmel, IN | $106K–$131K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124989809) |
+| Medical Office Receptionist | Carehere LLC | Pleasanton, CA | $22.40 - $28.00 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124984846) |
+| PAYROLL TECH/ ACCOUNTING ASSISTANT | Royal American Companies | FL | $19.00 - $21.00 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124984805) |
+| Treasury and Accounting Specialist | Royal American Companies | FL | $19.00 - $21.00 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124984803) |
+| Accounts Payable | Royal American Companies | FL | $17.00 - $20.00 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124984801) |
+| Vehicle Processing Clerk (Remote - Alabama) | Morley | Remote (AL) | $14 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124983770) |
+| Sales Representative III, Deep Brain Stimulation (DBS) - Raleigh-Durham, NC | Medtronic | Winston Salem, NC | $75K | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124979602) |
+| Procedure Development Representative - CA/NV/AZ/HI/OR | Medtronic | Sacramento, CA | $85K | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124979496) |
+| Sales Representative I, Spine - Alexandria/Arlington, VA; Washington DC | Medtronic | Arlington, VA | $60K | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124979491) |
+| Recruiter II | Mesa Natural Gas Solutions | WY - Evansville, WY | $55,000.00 - $74,000.00 Salary | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124979391) |
+| Shop Apprentice, Service Maintenance | Mesa Natural Gas Solutions | TX - Midland, TX | $18.00 - $20.00 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124979388) |
+| Reliability Engineering Manager | Mesa Natural Gas Solutions | CO - HQ - Loveland, CO | $171,000.00 - $190,000.00 Salary | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124979386) |
+| Consultant Pharmacist | Operation Par, Inc. | Largo Campus - Largo, FL | $68.00 - $70.00 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124979379) |
+| Property Administrator at 4747 Bethesda Ave | Jbg Smith | Bethesda, MD | $24–$25/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124978071) |
+| Caregiver Associate - Short Hour Mornings | Tribute Home Care | Waltham, MA | $30 per hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124975014) |
+| Medical Assistant - Temporary | The US Oncology Network | Emeryville, CA | $25.25–$35.62/hr | Contract | 2026-12-12 | [View](https://veritahire.com/j/124971198) |
+| Tax Manager | Cerity Partners | Louisville, KY | $150K–$170K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124970189) |
+| Territory Retail Lead - Moultrie, GA (E) | Anderson Merchandisers | Moultrie, GA | $16/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124969619) |
+| Retail Merchandiser - Scarborough, ME (E) | Anderson Merchandisers | Scarborough, ME | $18.37–$21.14/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124969577) |
+| Surge Merchandiser - Harker Heights, TX (E) | Anderson Merchandisers | Harker Heights, TX | $15.50/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124968790) |
+| Team Lead, HRBPs and Employee Relations & Compliance | Hebrew SeniorLife | Dedham, MA | $102K–$153K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124967285) |
+| Director, Site Supply Chain & Procurement - Bracco Imaging Operations | Bracco | NC | $200K–$220K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124964733) |
+| Counselor 1 (Oglethorpe County) | Team Georgia | GA | $55K–$58K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124960030) |
+| Bank Sales & Service Rep (Universal Banker) | First Citizens Bank | Sacramento, CA | $20.00 to $27.00 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124954308) |
+| Managing Director, Innovation Banking - Fintech | First Citizens Bank | San Francisco, CA | $ 247,500- $ 330,000 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124954307) |
+| Principal Compliance Lead | Capital Group | CA | $186K–$297K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124950491) |
+| Solutions Engineering Manager | Capital Group | CA | $186K–$297K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124950489) |
+| APPRENTICE TECHNICIAN | Carter Machinery | Felton, DE | $19.08 - $23.98 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124947885) |
+| DATA CENTER PROJECT MANAGER | Carter Machinery | Midland, TX | $90,000 to $105,000 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124947867) |
+| EXPRESS LUBE TECHNICIAN | Carter Machinery | Fredericksburg, VA | $34.97 - $43.96 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124947855) |
+| Team Member | Circle K | Minneapolis, MN | $16.37–$16.87/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124942351) |
+| Assistant Manager | Circle K | Warroad, MN | $15–$18/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124942203) |
+| Customer Service Representative | Circle K | Colorado Springs, CO | $15.50–$16/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124941479) |
+| Part Time RN | Brown University Health (formerly Lifespan) | Providence, RI | $35.56–$60/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124940004) |
+| Registered Nurse Med-Surg Part-Time | Brown University Health (formerly Lifespan) | Providence, RI | $35.56–$60/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124940003) |
+| WED - 2027 New Grad Engineer I (For Current & Recent HNTB Interns Only) | HNTB | Los Angeles, CA | $76K–$115K | Internship | 2026-12-12 | [View](https://veritahire.com/j/124939846) |
+| ENV SVCS WKR/HOUSEKEEPER | Universal Health Services | DC | $18.40 to $25.00 an hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939800) |
+| Registered Nurse - Part time (3pm 11:30pm) | Universal Health Services | CHICAGO, IL | $40–$50/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124939798) |
+| ADMISSIONS REP/REGISTRAR - SOUTHERN HIGHLAND FED (FULL-TIME) | Universal Health Services | LAS VEGAS, NV | $18.00 to $23.31 an hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939791) |
+| Leasing Consultant - Aventon Victory | Pegasus Residential | Savannah, GA | $21/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939535) |
+| Warehouse Supervisor (Days) | Performance Food Group | Springfield, OH | $63,000.00 /Yr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939429) |
+| Sales Service Rep | Performance Food Group | Lexington, KY | $18.00/Hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939423) |
+| Lead, Warehouse | Performance Food Group | Portland, OR | $35.24 /Hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939420) |
+| Director, Client Segment Marketing-Mobile & Consumer Business Unit | Micron Technology | Boise, ID | $177,000.00 - $367,000.00 a year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939339) |
+| Ecosystem Partner Manager | Micron Technology | San Jose, CA | $199,000.00 - $337,000.00 a year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939328) |
+| SoC RAS Architect, Senior Member of Technical Staff (SMTS) | Micron Technology | Folsom, CA | $185,000.00 - $351,000.00 a year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939316) |
+| Sub DMS Instructor-West Covina | North-west College | West Covina - West Covina, CA | $35.00 - $38.00 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939276) |
+| Adjunct RN (Med Surg) Clinical Instructor - Marsha Fuest School of Nursing - West Covina | North-west College | MFSON WC - West Covina, CA | $50.00 - $55.00 Hourly | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124939271) |
+| Adjunct RN (Mental Health) Clinical Instructor - Marsha Fuerst School of Nursing - West Covina | North-west College | MFSON WC - West Covina, CA | $55.00 - $60.00 Hourly | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124939266) |
+| Senior Master Scheduler | Lycoming Engines | Hunt Valley, MD | $136,400 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939174) |
+| Software Engineer II | Lycoming Engines | Hunt Valley, MD | $135,000 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124939162) |
+| Practice Manager | Rarebreed Veterinary Partners | PA | $75K–$90K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124938984) |
+| HUMAN SERVICES MANAGER | Kwa (korean Women's Association) | Tacoma, WA | $33.53 - $36 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124938871) |
+| Trim Operator-2nd Shift | Corle Building Systems | Inc - Imler, PA | $17.00 - $18.00 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124938268) |
+| DTR Machine Operator-2nd Shift | Corle Building Systems | Inc - Imler, PA | $18.00 - $22.00 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124938266) |
+| Dishwasher - Hilton Santa Barbara Beachfront Resort | Hilton | Santa Barbara, CA | $18.00 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124937577) |
+| Overnight Fix-It Person - Hilton Minneapolis | Hilton | Minneapolis, MN | $24.11/hr | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124937547) |
+| Doorperson | Hilton | New Orleans, LA | $10.00 an hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124937532) |
+| Physical Therapy Technician - Scottsdale (Full-Time) | Spooner Physical Therapy | Spooner Scottsdale - Scottsdale, AZ | $15.65 - $16.65 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124937264) |
+| Sr. Social Media Strategist, Video | Esri | Redlands, CA | $89K–$156K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124937254) |
+| Sr. C++ Software Development Engineer - ArcGIS Geocoding Algorithms | Esri | Redlands, CA | $123K–$202K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124937252) |
+| Principal C++ Software Development Engineer - ArcGIS Geocoding Algorithms | Esri | Redlands, CA | $151K–$247K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124937249) |
+| Bistro Attendant | Eskaton Properties | Grass Valley, CA | $20.00 / hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124936626) |
+| Bistro Attendant - On call | Eskaton Properties | Grass Valley, CA | $20.00 / hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124936619) |
+| Assistant Branch Manager | First Federal Bank | Meridian, ID | $62,190-$73,170/year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124936610) |
+| Customer Service Representative | Hall's Culligan | Cleveland, OH | $21.00 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124936442) |
+| Culture and Climate Coach | Ypsilanti Community Schools | Ypsilanti, MI | $50,000 Annually | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124936354) |
+| STEM Teacher | Ypsilanti Community Schools | Ypsilanti, MI | $46K–$57K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124936347) |
+| Payroll Supervisor | Abode Services | Fremont, CA | $108,000 - $115,000 annually | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124936230) |
+| Drone Mentor (81744) | Iona College | New Rochelle - New Rochelle, NY | $70.00 - $75.00 Hourly | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124936041) |
+| Logistics Specialist | Ryder System | Novi, MI | $55,000 - $60,000.00 per year | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124935952) |
+| Cafe Cook - Weekends Only | Central Baptist Village | IL | $18/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124935803) |
+| DEALER - TRAINEE $$$ | Mount Airy Casino Resort | Main Location - Mount Pocono, PA | $7.25 per hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124935721) |
+| Electrical Apprentice | A/z Corporation | MA - Grafton, MA | $18.00 - $25.00 Hourly | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124935662) |
+| Residential Coordinator | Lifestream | New Bedford, MA | $59K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124935089) |
+| Team Lead, Sales Part Time | Crocs | FL | $17–$21/hr | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124934461) |
+| Integrated Marketing Intern | Crocs | MA | $20–$25/hr | Internship | 2026-12-12 | [View](https://veritahire.com/j/124934413) |
+| Service Center Manager | Quality Automotive Services, Inc. Valvoline Instant Oil Change Franchisee | NC | $50,000.00 - $55,000.00 Salary | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124933200) |
+| Retail Administrative Coordinator | TJX Companies | North Conway, NH | $15.00 to $15.50 per hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124931943) |
+| 70120 - Merchandise Associate | TJX Companies | Roseville, CA | $16.90 to $17.40 per hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124931937) |
+| Seasonal Inventory Associate | TJX Companies | Fairview Heights, IL | $15.00 to $15.50 per hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124931922) |
+| Integrated Warehouse Solutions (IWS) - Business Development Manager, Southeast | DHL | Atlanta, GA | $93K–$124K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124931583) |
+| Pre - K Special Education Teacher | Windham Public School District | Willimantic, CT | $54K–$108K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124928833) |
+| Special Education Teacher | Windham Public School District | Willimantic, CT | $54K–$108K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124928831) |
+| Personal Lines Insurance Producer- Remote | Insurance Office of America | Remote (Arlington, TX) | $60,000 annually | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124926384) |
+| SAMHSA Training Coordinator | University of Colorado Boulder | Boulder, CO | $28K–$30K | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124925624) |
+| Temporary Researcher | University of Colorado Boulder | Boulder, CO | $20/hr | Contract | 2026-12-12 | [View](https://veritahire.com/j/124925622) |
+| Athletics Assistant A/V Technical Director | University of Colorado Boulder | Boulder, CO | $68K–$72K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124925619) |
+| Senior Principal iOS Architect - (Hybrid - San Diego, CA or Acton, MA) | Insulet Corporation | Acton, MA | $226K–$340K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124924096) |
+| Clinical Services Manager - Ithaca, NY (Field Based) | Insulet Corporation | Elmira, NY | $90K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124924027) |
+| Clinical Retention Specialist (West- UT, CA, AZ, CO, HI, ID, KS) | Insulet Corporation | KS | $87K–$131K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124923958) |
+| 4677 A/C - Galligan Elementary School: Educational Assistant - 1 Yr. | Taunton Public Schools | Taunton, MA | $25.07 - $26.54 Hourly Rate | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124920754) |
+| 4678 A - Martin Middle School: Long Term Substitute - Grade 5 (ELA) | Taunton Public Schools | Taunton, MA | $58,650 - $123,047 Per Contract | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124920748) |
+| 4679 A - Martin Middle School: Long Term Substitute - Grade 6 (ELA) | Taunton Public Schools | Taunton, MA | $58,650 - $123,047 Per Contract | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124920743) |
+| Teacher, Secondary Math (CHS) 26-27 SY | Boerne ISD | Boerne, TX | $60K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124919668) |
+| Special Education Aide (Foundational Learning) | Lockhart Isd | Lockhart, TX | $16.60 - $19.92 Per Hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124919134) |
+| Product Manager, Digital & AI Experiences | Visa | US - Austin, TX | $133K–$251K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124917961) |
+| Sr. Manager, Client Executive IV | Visa | US - Atlanta, GA | $183K–$345K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124917940) |
+| Director, Sales Engineering | Visa | US - Atlanta, GA | $194K–$330K | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124917892) |
+| Physical Therapist | Ascension (Oracle Recruiting) | Bartlesville, OK | $36.69 - $53.66 an hour | Part-time | 2026-12-12 | [View](https://veritahire.com/j/124917767) |
+| Medical Assistant Primary Care | Ascension (Oracle Recruiting) | Racine, WI | $18.64 - $24.85 an hour | Full-time | 2026-12-12 | [View](https://veritahire.com/j/124917766) |
+| Individual Placement- Habitat Management Technician at Imperial National Wildlife Refuge | Student Conservation Association | Yuma, AZ | $51K | - | 2026-12-12 | [View](https://veritahire.com/j/125100393) |
+| Behavioral Health Case Manager | Viaquest, Inc. | South Point, OH | $18.20–$20.90/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125079915) |
+| Licensed Massage Therapist - $2,000 to $4,000 Sign-on Bonus | Tricoci | Libertyville, IL | $15-$16.20/hour | - | 2026-12-12 | [View](https://veritahire.com/j/125079902) |
+| Licensed Nail Technician - Multiple Locations | Tricoci | Oak Brook, IL | $15-$16.20/hour | - | 2026-12-12 | [View](https://veritahire.com/j/125079897) |
+| Quality Excellence Capability Partner, North America | Liberator Medical | UT | $136K–$217K | - | 2026-12-12 | [View](https://veritahire.com/j/125075520) |
+| Patient Access Associate Specialist | Ensemble Health Partners | Kansas City, MO | $18.51–$24.04/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125064877) |
+| Pharmacist - Casual Status - Outpatient Pharmacy (Float) | Sanford Health | WI | $61–$87.50/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125062314) |
+| Machine Learning Compiler Engineer | Qualcomm | Boxborough, MA | $162K–$243K | - | 2026-12-12 | [View](https://veritahire.com/j/125056317) |
+| Data Center Manager - Software & System Platforms | Qualcomm | Remote | $124K–$186K | - | 2026-12-12 | [View](https://veritahire.com/j/125056316) |
+| NPI Program Analyst, Specialist | Qualcomm | San Diego, CA | $43.45–$65.15/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125056308) |
+| Field Technician - Asset Inventory & Tagging | Consolidated Engineering Laboratories | Tempe, AZ | $20.00 - $25.00 hourly | - | 2026-12-12 | [View](https://veritahire.com/j/125047401) |
+| Client Partner, NimbleRx (Customer Success) | Nimblerx | CA | $75K–$115K | - | 2026-12-12 | [View](https://veritahire.com/j/125047395) |
+| Senior Full-Stack Engineer, NimbleRx | Nimblerx | CA | $205K–$240K | - | 2026-12-12 | [View](https://veritahire.com/j/125047394) |
+| Senior Data Engineer, NimbleRx | Nimblerx | CA | $195K–$228K | - | 2026-12-12 | [View](https://veritahire.com/j/125047392) |
+| Personal Bank | KeyBank | Bonney Lake, WA | $20.67 - $31.25 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/125044028) |
+| Water Wastewater Instrumentation, Controls & Electrical Technician (ICE Tech) | Gainesville Regional Utilities | Gainesville, FL | $34.71–$43.15/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125037748) |
+| Medical Assistant - Surgical Oncology - Days | Endeavor Health Clinical Operations | IL | $20.29–$29.42/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125031591) |
+| Lead Paralegal Healthcare Transactions | Walgreens | IL | $65K–$114K | - | 2026-12-12 | [View](https://veritahire.com/j/125025967) |
+| Pharmacist - $25K Sign-On Bonus Available | Walgreens | Austin, TX | $60.90–$82.30/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125025966) |
+| Tanker Trailer Mechanic | Depot Connect International | North Little Rock, AR | $19.00 to $36.00 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/125022285) |
+| Provider Relations Account Executive - Cigna Healthcare - Remote | The Cigna Group | Remote (St. Louis, MO) | $128K | - | 2026-12-12 | [View](https://veritahire.com/j/125020549) |
+| Retail Network Risk and Underwriting Advisor - Evernorth Health Services - Hybrid | The Cigna Group | CT | $148K | - | 2026-12-12 | [View](https://veritahire.com/j/125020528) |
+| Director of Integration - Evernorth - Hybrid | The Cigna Group | St. Louis, MO | $268K | - | 2026-12-12 | [View](https://veritahire.com/j/125020526) |
+| Senior Project Manager | JLL | Boston, MA | $186K | - | 2026-12-12 | [View](https://veritahire.com/j/125017576) |
+| Retail HVAC Program Manager | JLL | Deerfield Beach, FL | $110K | - | 2026-12-12 | [View](https://veritahire.com/j/125017571) |
+| Project Manager | JLL | Orlando, FL | $95K | - | 2026-12-12 | [View](https://veritahire.com/j/125017558) |
+| Freight/Receiving | The Home Depot | UPLAND, CA | $22–$23/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125004470) |
+| Asset Protection Specialist | The Home Depot | SIGNAL HILL, CA | $23/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125004463) |
+| Repair and Tool Technician | The Home Depot | LAS VEGAS, NV | $19/hr | - | 2026-12-12 | [View](https://veritahire.com/j/125004461) |
+| Ostomy Skin Care Coordinator | Silver Cross | New Lenox, IL | $35.00-$50.00/hour | - | 2026-12-12 | [View](https://veritahire.com/j/124994156) |
+| General Production / Machine Operator 2nd Shift | Salm Partners, LLC | WI | $24.60/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124990017) |
+| CNC Machinist | Triumph | WA | $21.00 - $32.00 Per Hour | - | 2026-12-12 | [View](https://veritahire.com/j/124984717) |
+| CNC Programmer | Triumph | WA | $26.00 - $40.00 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/124984708) |
+| Residential Loan Officer | Associated Bank | MN | $17.00 - $25.85 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/124975097) |
+| Commercial Credit Analyst | Columbia Bank | Santa Maria, CA | $23–$33/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124950086) |
+| PD Endoscopy RN | Brown University Health (formerly Lifespan) | Providence, RI | $56.06/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124940005) |
+| Retail Omni Fulfillment Associate | Dick's Sporting Goods | Minnetonka, MN | $15.50–$24.25/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124939928) |
+| Event Programming Lead | Dick's Sporting Goods | Jersey City, NJ | $20–$28/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124939924) |
+| Project Manager II - Civil | HNTB | Malta, NY | $151K–$301K | - | 2026-12-12 | [View](https://veritahire.com/j/124939831) |
+| Office Director of Operations | HNTB | Bellevue, WA | $249K–$398K | - | 2026-12-12 | [View](https://veritahire.com/j/124939825) |
+| Plant Protection Officer - 2nd Shift | Lycoming Engines | Hunt Valley, MD | $22/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124939172) |
+| Veterinary Assistant Ophthalmology Department | Rarebreed Veterinary Partners | PA | $18 - $22.00/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124939005) |
+| Radiology Veterinary Assistant | Rarebreed Veterinary Partners | ME | $26.00-$31.00 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/124939001) |
+| Lunchroom Supervisor | Ypsilanti Community Schools | Ypsilanti, MI | $12.48/hour | - | 2026-12-12 | [View](https://veritahire.com/j/124936365) |
+| Fuel Island Technician Entry Level | Ryder System | ST. CHARLES, IL | $26.24 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/124935943) |
+| Truck Driver CDL A Solo Home Daily | Ryder System | Greenfield, IN | $32.00 Per Hour | - | 2026-12-12 | [View](https://veritahire.com/j/124935871) |
+| Sales Associate | Crocs | TX | $14–$16.50/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124934473) |
+| School Van Driver | Woodland School District 50 | Gurnee, IL | $20.16 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/124932308) |
+| School Bus Driver'); document.write(' | Woodland School District 50 | Gurnee, IL | $26.52 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/124932289) |
+| School Bus Assistant | Woodland School District 50 | Gurnee, IL | $16.59/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124932277) |
+| Group Coordinator Lead - Quality Techinician | DHL | Canal Winchester, OH | $21.50/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124931646) |
+| Roll Grab Operator | DHL | Tunkhannock, PA | $23.75 per hour | - | 2026-12-12 | [View](https://veritahire.com/j/124931300) |
+| 7th Grade Math Long Term Substitute Teacher | Windham Public School District | Willimantic, CT | $250/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124928829) |
+| Assistant Store Manager | Ross Stores | Hempstead, NY | $25.39–$39.67/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124925882) |
+| Customer Advocate | Safelite | Petersburg, VA | $19.75/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124925838) |
+| Auto Glass Installation Technician Trainee | Safelite | Arlington, VA | $25.25/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124925837) |
+| Warehouse Associate II | Safelite | Salt Lake City, UT | $21.50/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124925830) |
+| Curbside Team Member | Meijer Great Lakes LP | Mokena, IL | $15.25–$16.98/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124925767) |
+| Store Detective | Meijer Great Lakes LP | Bolingbrook, IL | $16.05–$25.15/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124925757) |
+| Dairy Frozen Associate | Meijer Great Lakes LP | Ann Arbor, MI | $15.25/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124925747) |
+| Entry Level Recruiter - $2,500 Sign-On Bonus | Total Quality Logistics | Fort Worth, TX | $45K | - | 2026-12-12 | [View](https://veritahire.com/j/124925715) |
+| Senior Data Engineer | Total Quality Logistics | Charlotte, NC | $104K–$149K | - | 2026-12-12 | [View](https://veritahire.com/j/124925714) |
+| Cargo Security Associate | Total Quality Logistics | Cincinnati, OH | $18.50/hr | - | 2026-12-12 | [View](https://veritahire.com/j/124925704) |
 <!-- jobs:end -->
 
 ## Data and reuse
